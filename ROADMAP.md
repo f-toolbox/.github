@@ -7,21 +7,21 @@ is quality and consistency across every repository, not the number of tools.
 
 | Tool | Repo | Version (crates.io) | AUR |
 |:---|:---|:---|:---|
-| `fmv` | [f-toolbox/fmv](https://github.com/f-toolbox/fmv) | `0.4.x` | `fmv-rs` |
-| `fmv-core` | inside `f-toolbox/fmv` | `0.1.x` | — |
-| `fcp` | [f-toolbox/fcp](https://github.com/f-toolbox/fcp) | `0.2.x` | `fcp-rs` |
-| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.5.x` | `ffind-rs`, `ffind-rs-bin` |
-| `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.x` | `frm-rs` |
+| `fmv` | [f-toolbox/fmv](https://github.com/f-toolbox/fmv) | `0.4.2` | `fmv-rs` |
+| `fmv-core` | inside `f-toolbox/fmv` | `0.1.1` | — |
+| `fcp` | [f-toolbox/fcp](https://github.com/f-toolbox/fcp) | `0.2.1` | `fcp-rs` |
+| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.5.2` | `ffind-rs`, `ffind-rs-bin` |
+| `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.1` | `frm-rs` |
 
 ## P0 — organization hygiene and release discipline
 
 - [x] Organization profile and common community health files.
 - [x] Repositories transferred to `f-toolbox` and metadata updated.
-- [ ] Dependency refresh and patch releases for yanked packages and updated
+- [x] Dependency refresh and patch releases for yanked packages and updated
       `repository` metadata.
-- [ ] Repository topics, branch protection against force-push/deletion,
+- [x] Repository topics, branch protection against force-push/deletion,
       Dependabot, and `cargo audit` in CI.
-- [ ] Shared CLI/JSON/exit-code contract and release checklist.
+- [x] Shared CLI/JSON/exit-code contract and release checklist.
 
 ## P1 — remove duplication and prove quality
 
