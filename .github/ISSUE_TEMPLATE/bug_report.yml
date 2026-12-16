@@ -1,0 +1,45 @@
+name: Bug report
+description: Something is broken or behaves differently from the documented contract.
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. For security or data-loss issues, please use GitHub Security Advisories instead of a public issue (see SECURITY.md).
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and version
+      description: Repository and output of `--version`.
+      placeholder: frm 0.1.0 / fmv 0.4.1 / fcp 0.2.0 / ffind 0.5.1
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Distribution, kernel, and filesystem types involved.
+      placeholder: Arch Linux, Linux 6.12, source tmpfs, destination btrfs
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and reproduction
+      description: Minimal command, setup, and `--dry-run --json` output when relevant.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include stderr, exit status, or JSON output.
+    validations:
+      required: true

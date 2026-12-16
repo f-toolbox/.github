@@ -1,0 +1,50 @@
+# Roadmap
+
+f-toolbox builds a small family of dependable Linux filesystem CLIs. The goal
+is quality and consistency across every repository, not the number of tools.
+
+## Current tools
+
+| Tool | Repo | Version (crates.io) | AUR |
+|:---|:---|:---|:---|
+| `fmv` | [f-toolbox/fmv](https://github.com/f-toolbox/fmv) | `0.4.x` | `fmv-rs` |
+| `fmv-core` | inside `f-toolbox/fmv` | `0.1.x` | — |
+| `fcp` | [f-toolbox/fcp](https://github.com/f-toolbox/fcp) | `0.2.x` | `fcp-rs` |
+| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.5.x` | `ffind-rs`, `ffind-rs-bin` |
+| `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.x` | `frm-rs` |
+
+## P0 — organization hygiene and release discipline
+
+- [x] Organization profile and common community health files.
+- [x] Repositories transferred to `f-toolbox` and metadata updated.
+- [ ] Dependency refresh and patch releases for yanked packages and updated
+      `repository` metadata.
+- [ ] Repository topics, branch protection against force-push/deletion,
+      Dependabot, and `cargo audit` in CI.
+- [ ] Shared CLI/JSON/exit-code contract and release checklist.
+
+## P1 — remove duplication and prove quality
+
+- [ ] Extract genuinely duplicated size/time/filter parsing used by `ffind` and
+      `frm` into a small shared crate; leave tool-specific CLI parsing local.
+- [ ] Property/fuzz tests for parser input, symlink-cycle traversal, and JSON
+      streaming.
+- [ ] Coverage reporting in CI and explicit review of uncovered error paths.
+- [ ] Filesystem matrix checks: ext4, tmpfs, btrfs (ACL/xattr/reflink), normal
+      user and root.
+- [ ] `cargo deny` / `cargo machete` checks and tracked benchmark baselines.
+
+## P2 — product polish
+
+- [ ] Organization landing page with install matrix and honest benchmark notes.
+- [ ] `cargo binstall` metadata and consistent binary release checksums.
+- [ ] Optional additions only after P0/P1 are green: `ffind --files-from`,
+      large-tree parallelism for `fmv`/`fcp`, `fcp --sparse`.
+
+## Non-goals
+
+- Cross-platform ports: these tools use Linux syscalls directly.
+- Daemons, telemetry, or network dependencies.
+- Shipping new `f*` tools before the current four share the same quality bar.
+- Replacing GNU coreutils in cases where Linux-specific safety semantics
+  conflict with compatibility (documented per tool).
