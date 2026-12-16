@@ -39,6 +39,7 @@ fmv -j8 archive/ /mnt/backup/          # parallel tree move
 fcp -a project/ /mnt/backup/           # archive-mode recursive copy
 ffind -p "src/main" .                  # full-path search
 ffind --hash --hash-algo sha256 --json # duplicate-hunting stream
+frm -r --older-than 30d -t f /tmp/data # selective safe cleanup
 ```
 
 ## Repositories
@@ -46,6 +47,7 @@ ffind --hash --hash-algo sha256 --json # duplicate-hunting stream
 - [fmv](https://github.com/f-toolbox/fmv) — mover + `fmv-core`
 - [fcp](https://github.com/f-toolbox/fcp) — copier
 - [ffind](https://github.com/f-toolbox/ffind) — finder
+- [frm](https://github.com/f-toolbox/frm) — remover
 - [wall-vault](https://github.com/Sqrilizz/wall-vault) — wallpapers by Sqrilizz
 
 ## License
