@@ -1,0 +1,52 @@
+# f-toolbox
+
+Fast, scriptable Linux filesystem tools.
+
+Small, single-purpose CLIs that replace everyday coreutils commands with
+parallel workers, direct Linux syscalls, safe defaults, and machine-readable
+output.
+
+## Tools
+
+| Tool | What it does | Install |
+|:---|:---|:---|
+| **[fmv](https://github.com/f-toolbox/fmv)** | Multi-threaded `mv` replacement. Cross-filesystem tree moves, atomic overwrites, hard-link and xattr/ACL preservation, GNU-style backups. | `cargo install fmv-rs` · `paru -S fmv-rs` |
+| **[fcp](https://github.com/f-toolbox/fcp)** | Multi-threaded recursive copier. Parallel file copies, chunked large files, atomic overwrites, metadata preservation, GNU-style backups. | `cargo install fcp-rs` · `paru -S fcp-rs` |
+| **[ffind](https://github.com/f-toolbox/ffind)** | High-performance parallel file finder. Work-stealing traversal, `getdents64`/`statx`, `.gitignore` support, fuzzy matching, JSON streaming, hashes. | `cargo install ffind-rs` · `paru -S ffind-rs` |
+| **[fmv-core](https://crates.io/crates/fmv-core)** | Shared copy, metadata, xattr, backup, and worker-pool engine used by `fmv` and `fcp`. | `cargo add fmv-core` |
+
+## Shared principles
+
+- **Linux-native:** `renameat2(2)`, `copy_file_range(2)`, `getdents64`, `statx(2)`
+  and `FICLONE` where useful; no cross-platform abstractions on the hot path.
+- **Parallel by default:** worker pools for independent files and chunked
+  copying for large ones.
+- **Safe overwrites:** existing destinations are replaced through a temporary
+  file and an atomic rename, never truncated in place.
+- **Scriptable:** line-delimited `--json`, `--dry-run`, stable exit codes, and
+  shell completions.
+- **Metadata aware:** mode, ownership, timestamps, hard links, extended
+  attributes, POSIX ACLs, and SELinux labels.
+- **Tested hard:** GNU differential suites, cross-device integration tests,
+  stress loops under file-descriptor and memory limits, and nightly
+  AddressSanitizer/LeakSanitizer runs.
+
+## Quick examples
+
+```bash
+fmv -j8 archive/ /mnt/backup/          # parallel tree move
+fcp -a project/ /mnt/backup/           # archive-mode recursive copy
+ffind -p "src/main" .                  # full-path search
+ffind --hash --hash-algo sha256 --json # duplicate-hunting stream
+```
+
+## Repositories
+
+- [fmv](https://github.com/f-toolbox/fmv) — mover + `fmv-core`
+- [fcp](https://github.com/f-toolbox/fcp) — copier
+- [ffind](https://github.com/f-toolbox/ffind) — finder
+- [wall-vault](https://github.com/Sqrilizz/wall-vault) — wallpapers by Sqrilizz
+
+## License
+
+MIT across the tool repositories.
