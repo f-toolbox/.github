@@ -7,12 +7,12 @@ is quality and consistency across every repository, not the number of tools.
 
 | Tool | Repo | Version (crates.io) | AUR |
 |:---|:---|:---|:---|
-| `fmv` | [f-toolbox/fmv](https://github.com/f-toolbox/fmv) | `0.4.2` | `fmv-rs` |
+| `fmv` | [f-toolbox/fmv](https://github.com/f-toolbox/fmv) | `0.4.3` | `fmv-rs` |
 | `fmv-core` | inside `f-toolbox/fmv` | `0.1.1` | — |
 | `ftool-common` | [f-toolbox/ftool-common](https://github.com/f-toolbox/ftool-common) | `0.1.0` | — |
-| `fcp` | [f-toolbox/fcp](https://github.com/f-toolbox/fcp) | `0.2.1` | `fcp-rs` |
-| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.5.3` | `ffind-rs`, `ffind-rs-bin` |
-| `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.2` | `frm-rs` |
+| `fcp` | [f-toolbox/fcp](https://github.com/f-toolbox/fcp) | `0.2.2` | `fcp-rs` |
+| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.5.4` | `ffind-rs`, `ffind-rs-bin` |
+| `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.3` | `frm-rs` |
 
 ## P0 — organization hygiene and release discipline
 
@@ -37,8 +37,10 @@ is quality and consistency across every repository, not the number of tools.
 
 ## P2 — product polish
 
-- [ ] Organization landing page with install matrix and honest benchmark notes.
-- [ ] `cargo binstall` metadata and consistent binary release checksums.
+- [x] Organization landing page with install matrix and honest benchmark notes
+      at [f-toolbox.github.io](https://f-toolbox.github.io).
+- [x] `cargo binstall` metadata and consistent binary release checksums
+      (per-file `.sha256` files plus combined `SHA256SUMS`, verified by release CI).
 - [ ] Optional additions only after P0/P1 are green: `ffind --files-from`,
       large-tree parallelism for `fmv`/`fcp`, `fcp --sparse`.
 

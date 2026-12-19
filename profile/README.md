@@ -1,6 +1,7 @@
 # f-toolbox
 
-Fast, scriptable Linux filesystem tools.
+Fast, scriptable Linux filesystem tools. Landing page with install options and
+benchmark baselines: [f-toolbox.github.io](https://f-toolbox.github.io).
 
 Small, single-purpose CLIs that replace everyday coreutils commands with
 parallel workers, direct Linux syscalls, safe defaults, and machine-readable
@@ -10,6 +11,8 @@ output.
 
 | Tool | What it does | Install |
 |:---|:---|:---|
+Prebuilt glibc and musl x86_64 Linux binaries are available through `cargo binstall <crate>`, and every GitHub release includes per-file `.sha256` checksums plus a combined `SHA256SUMS` manifest.
+
 | **[fmv](https://github.com/f-toolbox/fmv)** | Multi-threaded `mv` replacement. Cross-filesystem tree moves, atomic overwrites, hard-link and xattr/ACL preservation, GNU-style backups. | `cargo install fmv-rs` · `paru -S fmv-rs` |
 | **[fcp](https://github.com/f-toolbox/fcp)** | Multi-threaded recursive copier. Parallel file copies, chunked large files, atomic overwrites, metadata preservation, GNU-style backups. | `cargo install fcp-rs` · `paru -S fcp-rs` |
 | **[ffind](https://github.com/f-toolbox/ffind)** | High-performance parallel file finder. Work-stealing traversal, `getdents64`/`statx`, `.gitignore` support, fuzzy matching, JSON streaming, hashes. | `cargo install ffind-rs` · `paru -S ffind-rs` |
