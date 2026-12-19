@@ -31,8 +31,8 @@ is quality and consistency across every repository, not the number of tools.
 - [x] Property/fuzz tests for parser input, symlink-cycle traversal, and JSON
       streaming.
 - [x] Coverage reporting in CI and explicit review of uncovered error paths.
-- [ ] Filesystem matrix checks: ext4, tmpfs, btrfs (ACL/xattr/reflink), normal
-      user and root.
+- [x] Filesystem matrix checks: ext4, tmpfs, btrfs (ACL/xattr/reflink), normal
+      user and root, automated by `scripts/fs-matrix.sh` in each tool repo.
 - [x] `cargo deny` / `cargo machete` checks and tracked benchmark baselines.
 
 ## P2 — product polish
