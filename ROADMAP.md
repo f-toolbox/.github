@@ -9,9 +9,10 @@ is quality and consistency across every repository, not the number of tools.
 |:---|:---|:---|:---|
 | `fmv` | [f-toolbox/fmv](https://github.com/f-toolbox/fmv) | `0.4.2` | `fmv-rs` |
 | `fmv-core` | inside `f-toolbox/fmv` | `0.1.1` | — |
+| `ftool-common` | [f-toolbox/ftool-common](https://github.com/f-toolbox/ftool-common) | `0.1.0` | — |
 | `fcp` | [f-toolbox/fcp](https://github.com/f-toolbox/fcp) | `0.2.1` | `fcp-rs` |
-| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.5.2` | `ffind-rs`, `ffind-rs-bin` |
-| `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.1` | `frm-rs` |
+| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.5.3` | `ffind-rs`, `ffind-rs-bin` |
+| `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.2` | `frm-rs` |
 
 ## P0 — organization hygiene and release discipline
 
@@ -25,14 +26,14 @@ is quality and consistency across every repository, not the number of tools.
 
 ## P1 — remove duplication and prove quality
 
-- [ ] Extract genuinely duplicated size/time/filter parsing used by `ffind` and
+- [x] Extract genuinely duplicated size/time/filter parsing used by `ffind` and
       `frm` into a small shared crate; leave tool-specific CLI parsing local.
-- [ ] Property/fuzz tests for parser input, symlink-cycle traversal, and JSON
+- [x] Property/fuzz tests for parser input, symlink-cycle traversal, and JSON
       streaming.
-- [ ] Coverage reporting in CI and explicit review of uncovered error paths.
+- [x] Coverage reporting in CI and explicit review of uncovered error paths.
 - [ ] Filesystem matrix checks: ext4, tmpfs, btrfs (ACL/xattr/reflink), normal
       user and root.
-- [ ] `cargo deny` / `cargo machete` checks and tracked benchmark baselines.
+- [x] `cargo deny` / `cargo machete` checks and tracked benchmark baselines.
 
 ## P2 — product polish
 

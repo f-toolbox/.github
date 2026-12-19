@@ -14,6 +14,7 @@ output.
 | **[fcp](https://github.com/f-toolbox/fcp)** | Multi-threaded recursive copier. Parallel file copies, chunked large files, atomic overwrites, metadata preservation, GNU-style backups. | `cargo install fcp-rs` · `paru -S fcp-rs` |
 | **[ffind](https://github.com/f-toolbox/ffind)** | High-performance parallel file finder. Work-stealing traversal, `getdents64`/`statx`, `.gitignore` support, fuzzy matching, JSON streaming, hashes. | `cargo install ffind-rs` · `paru -S ffind-rs` |
 | **[frm](https://github.com/f-toolbox/frm)** | Fast, safe parallel remover. Bottom-up tree deletion, protected `/`/`$HOME`/cwd/mount points, symlink safety, age/size/type/empty cleanup filters. | `cargo install frm-rs` · `paru -S frm-rs` |
+| **[ftool-common](https://github.com/f-toolbox/ftool-common)** | Shared byte-size, age, and date filter parsing for `ffind` and `frm`. | `cargo add ftool-common` |
 | **[fmv-core](https://crates.io/crates/fmv-core)** | Shared copy, metadata, xattr, backup, and worker-pool engine used by `fmv` and `fcp`. | `cargo add fmv-core` |
 
 ## Shared principles
@@ -48,6 +49,7 @@ frm -r --older-than 30d -t f /tmp/data # selective safe cleanup
 - [fcp](https://github.com/f-toolbox/fcp) — copier
 - [ffind](https://github.com/f-toolbox/ffind) — finder
 - [frm](https://github.com/f-toolbox/frm) — remover
+- [ftool-common](https://github.com/f-toolbox/ftool-common) — shared filter parsers
 - [wall-vault](https://github.com/Sqrilizz/wall-vault) — wallpapers by Sqrilizz
 
 ## License
