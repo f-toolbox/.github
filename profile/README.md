@@ -11,7 +11,7 @@ output.
 
 | Tool | What it does | Install |
 |:---|:---|:---|
-Prebuilt glibc and musl x86_64 Linux binaries are available through `cargo binstall <crate>`, and every GitHub release includes per-file `.sha256` checksums plus a combined `SHA256SUMS` manifest.
+Prebuilt glibc and musl x86_64 Linux binaries are available through `cargo binstall <crate>` after installing `cargo-binstall`, and every GitHub release includes per-file `.sha256` checksums plus a combined `SHA256SUMS` manifest.
 
 | **[fmv](https://github.com/f-toolbox/fmv)** | Multi-threaded `mv` replacement. Cross-filesystem tree moves, atomic overwrites, hard-link and xattr/ACL preservation, GNU-style backups. | `cargo install fmv-rs` · `paru -S fmv-rs` |
 | **[fcp](https://github.com/f-toolbox/fcp)** | Multi-threaded recursive copier. Parallel file copies, chunked large files, atomic overwrites, metadata preservation, GNU-style backups. | `cargo install fcp-rs` · `paru -S fcp-rs` |
