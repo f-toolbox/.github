@@ -15,7 +15,7 @@ Prebuilt glibc and musl x86_64 Linux binaries are available through `cargo binst
 
 | **[fmv](https://github.com/f-toolbox/fmv)** | Multi-threaded `mv` replacement. Cross-filesystem tree moves, atomic overwrites, hard-link and xattr/ACL preservation, GNU-style backups. | `cargo install fmv-rs` · `paru -S fmv-rs` |
 | **[fcp](https://github.com/f-toolbox/fcp)** | Multi-threaded recursive copier. Parallel file copies, chunked large files, atomic overwrites, metadata preservation, GNU-style backups. | `cargo install fcp-rs` · `paru -S fcp-rs` |
-| **[ffind](https://github.com/f-toolbox/ffind)** | High-performance parallel file finder. Work-stealing traversal, `getdents64`/`statx`, `.gitignore` support, fuzzy matching, JSON streaming, hashes. | `cargo install ffind-rs` · `paru -S ffind-rs` |
+| **[ffind](https://github.com/f-toolbox/ffind)** | High-performance parallel file finder. Work-stealing traversal, `getdents64`/`statx`, `.gitignore` support, root lists (`--files-from`), fuzzy matching, JSON streaming, hashes. | `cargo install ffind-rs` · `paru -S ffind-rs` |
 | **[frm](https://github.com/f-toolbox/frm)** | Fast, safe parallel remover. Bottom-up tree deletion, protected `/`/`$HOME`/cwd/mount points, symlink safety, age/size/type/empty cleanup filters. | `cargo install frm-rs` · `paru -S frm-rs` |
 | **[ftool-common](https://github.com/f-toolbox/ftool-common)** | Shared byte-size, age, and date filter parsing for `ffind` and `frm`. | `cargo add ftool-common` |
 | **[fmv-core](https://crates.io/crates/fmv-core)** | Shared copy, metadata, xattr, backup, and worker-pool engine used by `fmv` and `fcp`. | `cargo add fmv-core` |
