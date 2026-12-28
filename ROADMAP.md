@@ -11,7 +11,7 @@ is quality and consistency across every repository, not the number of tools.
 | `fmv-core` | inside `f-toolbox/fmv` | `0.1.2` | — |
 | `ftool-common` | [f-toolbox/ftool-common](https://github.com/f-toolbox/ftool-common) | `0.1.0` | — |
 | `fcp` | [f-toolbox/fcp](https://github.com/f-toolbox/fcp) | `0.3.0` | `fcp-rs` |
-| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.6.1` | `ffind-rs`, `ffind-rs-bin` |
+| `ffind` | [f-toolbox/ffind](https://github.com/f-toolbox/ffind) | `0.7.0` | `ffind-rs`, `ffind-rs-bin` |
 | `frm` | [f-toolbox/frm](https://github.com/f-toolbox/frm) | `0.1.3` | `frm-rs` |
 
 ## P0 — organization hygiene and release discipline
@@ -49,6 +49,9 @@ is quality and consistency across every repository, not the number of tools.
 - [x] `fcp --sparse=auto|always|never` with GNU-compatible `--reflink=always`
       restriction, backed by `fmv-core` `SparseMode`.
 - [ ] Large-tree parallelism for `fmv`/`fcp` (bounded streaming work queue).
+- [x] `ffind` NTFS/FUSE traversal optimizations (buffered `getdents64` reads,
+      listing-derived `.gitignore` detection, `dirfd`-relative `statx`) and
+      `--stream` for streaming fuzzy matches.
 
 ## Non-goals
 

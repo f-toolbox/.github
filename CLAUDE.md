@@ -91,7 +91,7 @@ As of 2026-12-27, the verified releases are:
 | `fmv-rs` / `fmv` | `0.4.3` | workspace package |
 | `fmv-core` | `0.1.1` | published before `fmv`/`fcp` bumps |
 | `fcp-rs` / `fcp` | `0.2.2` | `--reflink` implemented; auto sparse preservation via `fmv-core` |
-| `ffind-rs` / `ffind` | `0.6.1` | `--files-from`, filesystem compatibility hardening, CI FS matrix |
+| `ffind-rs` / `ffind` | `0.7.0` | `--stream` streaming fuzzy matches, buffered NTFS/FUSE traversal |
 | `frm-rs` / `frm` | `0.1.3` | shared filters via `ftool-common` |
 | `ftool-common` | `0.1.0` | shared size/age/date parsing |
 | site | commit `9a731ee` | Pages built; cache-busted CSS/JS URLs |
